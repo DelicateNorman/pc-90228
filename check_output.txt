@@ -1,0 +1,8 @@
+d=2, k=2, cost=0.9182958341
+d=2, k=3, cost=0.8112781245
+d=3, k=2, cost=1.5000000000
+d=3, k=3, cost=1.3709505945
+d=2, k=4, cost=0.7219280949
+50 single-site contractions; 15 two-use tests; transpose control rejected.
+Sampling transcripts: 1089 expected residual and maximal gap: 0.2470703 0.6235352
+Pinching/Holevo comparisons: 50
